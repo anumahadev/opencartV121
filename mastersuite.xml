@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Suite"
+>
+<listeners>
+<listener class-name="utilities.extentReport"/>
+</listeners>
+
+  <test name="Test" thread-count="5">
+       <parameter name="os" value="windows"/>
+
+    <parameter name="browser" value="chrome"/>
+
+    <classes>
+      <class name="testCases.testCase01_Registration"/>
+      <class name="testCases.testCase02_LoginAccount"/>
+      
+    </classes>
+  </test>
+</suite>

@@ -1,0 +1,142 @@
+14:38:50.418 [main] INFO  testCases.testCase01_Registration - ******started test case******
+14:38:50.549 [main] INFO  testCases.testCase01_Registration - ******clicked my account link*****
+14:38:50.846 [main] INFO  testCases.testCase01_Registration - ******clicked register link******
+14:38:50.847 [main] INFO  testCases.testCase01_Registration - ******providing customer details*****
+14:39:01.273 [main] ERROR testCases.testCase01_Registration - test failed
+14:39:01.273 [main] DEBUG testCases.testCase01_Registration - debug logs..
+14:46:27.987 [main] INFO  testCases.testCase01_Registration - ******started test case******
+14:46:28.134 [main] INFO  testCases.testCase01_Registration - ******clicked my account link*****
+14:46:28.428 [main] INFO  testCases.testCase01_Registration - ******clicked register link******
+14:46:28.430 [main] INFO  testCases.testCase01_Registration - ******providing customer details*****
+14:46:29.678 [main] INFO  testCases.testCase01_Registration - ****tetscase completed****
+14:46:50.660 [main] INFO  testCases.testCase01_Registration - ******started test case******
+14:46:50.805 [main] INFO  testCases.testCase01_Registration - ******clicked my account link*****
+14:46:51.082 [main] INFO  testCases.testCase01_Registration - ******clicked register link******
+14:46:51.083 [main] INFO  testCases.testCase01_Registration - ******providing customer details*****
+14:46:52.293 [main] ERROR testCases.testCase01_Registration - test failed
+14:46:52.293 [main] DEBUG testCases.testCase01_Registration - debug logs..
+14:48:40.357 [main] INFO  testCases.testCase01_Registration - ******started test case******
+14:48:40.485 [main] INFO  testCases.testCase01_Registration - ******clicked my account link*****
+14:48:40.790 [main] INFO  testCases.testCase01_Registration - ******clicked register link******
+14:48:40.791 [main] INFO  testCases.testCase01_Registration - ******providing customer details*****
+14:48:41.967 [main] INFO  testCases.testCase01_Registration - ****tetscase completed****
+15:26:32.256 [main] INFO  testCases.testCase01_Registration - ******started test case******
+15:26:32.385 [main] INFO  testCases.testCase01_Registration - ******clicked my account link*****
+15:26:32.727 [main] INFO  testCases.testCase01_Registration - ******clicked register link******
+15:26:32.729 [main] INFO  testCases.testCase01_Registration - ******providing customer details*****
+15:26:33.929 [main] INFO  testCases.testCase01_Registration - ****tetscase completed****
+15:34:35.651 [TestNG-tests-1] INFO  testCases.testCase01_Registration - ******started test case******
+15:34:35.872 [TestNG-tests-1] INFO  testCases.testCase01_Registration - ******clicked my account link*****
+15:34:36.055 [TestNG-tests-2] INFO  testCases.testCase01_Registration - ******started test case******
+15:34:36.188 [TestNG-tests-2] INFO  testCases.testCase01_Registration - ******clicked my account link*****
+15:34:36.233 [TestNG-tests-1] INFO  testCases.testCase01_Registration - ******clicked register link******
+15:34:36.236 [TestNG-tests-1] INFO  testCases.testCase01_Registration - ******providing customer details*****
+15:34:36.772 [TestNG-tests-2] INFO  testCases.testCase01_Registration - ******clicked register link******
+15:34:36.773 [TestNG-tests-2] INFO  testCases.testCase01_Registration - ******providing customer details*****
+15:34:38.041 [TestNG-tests-1] INFO  testCases.testCase01_Registration - ****tetscase completed****
+15:34:38.404 [TestNG-tests-2] INFO  testCases.testCase01_Registration - ****tetscase completed****
+15:34:38.720 [TestNG-tests-3] INFO  testCases.testCase01_Registration - ******started test case******
+15:34:38.841 [TestNG-tests-3] INFO  testCases.testCase01_Registration - ******clicked my account link*****
+15:34:39.106 [TestNG-tests-3] INFO  testCases.testCase01_Registration - ******clicked register link******
+15:34:39.111 [TestNG-tests-3] INFO  testCases.testCase01_Registration - ******providing customer details*****
+15:34:40.121 [TestNG-tests-3] INFO  testCases.testCase01_Registration - ****tetscase completed****
+15:56:37.896 [main] INFO  testCases.testCase01_Registration - ******started test case******
+15:56:38.016 [main] INFO  testCases.testCase01_Registration - ******clicked my account link*****
+15:56:38.308 [main] INFO  testCases.testCase01_Registration - ******clicked register link******
+15:56:38.309 [main] INFO  testCases.testCase01_Registration - ******providing customer details*****
+15:56:39.563 [main] INFO  testCases.testCase01_Registration - ****tetscase completed****
+17:01:54.997 [main] INFO  testCases.testCase01_Registration - ******started test case******
+17:01:55.130 [main] INFO  testCases.testCase01_Registration - ******clicked my account link*****
+17:01:55.442 [main] INFO  testCases.testCase01_Registration - ******clicked register link******
+17:01:55.445 [main] INFO  testCases.testCase01_Registration - ******providing customer details*****
+17:01:58.551 [main] INFO  testCases.testCase02_LoginAccount - *****test case started ********
+17:04:11.006 [main] INFO  testCases.testCase01_Registration - ******started test case******
+17:04:11.138 [main] INFO  testCases.testCase01_Registration - ******clicked my account link*****
+17:04:11.531 [main] INFO  testCases.testCase01_Registration - ******clicked register link******
+17:04:11.532 [main] INFO  testCases.testCase01_Registration - ******providing customer details*****
+17:04:12.792 [main] INFO  testCases.testCase01_Registration - ****tetscase completed****
+17:04:14.497 [main] INFO  testCases.testCase02_LoginAccount - *****test case started ********
+17:10:40.767 [main] INFO  testCases.testCase01_Registration - ******started test case******
+17:10:40.895 [main] INFO  testCases.testCase01_Registration - ******clicked my account link*****
+17:10:41.213 [main] INFO  testCases.testCase01_Registration - ******clicked register link******
+17:10:41.215 [main] INFO  testCases.testCase01_Registration - ******providing customer details*****
+17:10:43.080 [main] INFO  testCases.testCase01_Registration - ****tetscase completed****
+17:10:44.958 [main] INFO  testCases.testCase02_LoginAccount - *****test case started ********
+17:14:54.944 [main] INFO  testCases.testCase01_Registration - ******started test case******
+17:14:55.069 [main] INFO  testCases.testCase01_Registration - ******clicked my account link*****
+17:14:55.383 [main] INFO  testCases.testCase01_Registration - ******clicked register link******
+17:14:55.385 [main] INFO  testCases.testCase01_Registration - ******providing customer details*****
+17:14:56.703 [main] INFO  testCases.testCase01_Registration - ****tetscase completed****
+17:14:58.486 [main] INFO  testCases.testCase02_LoginAccount - *****test case started ********
+17:16:53.325 [main] INFO  testCases.testCase01_Registration - ******started test case******
+17:16:53.450 [main] INFO  testCases.testCase01_Registration - ******clicked my account link*****
+17:16:53.789 [main] INFO  testCases.testCase01_Registration - ******clicked register link******
+17:16:53.790 [main] INFO  testCases.testCase01_Registration - ******providing customer details*****
+17:16:55.161 [main] INFO  testCases.testCase01_Registration - ****tetscase completed****
+17:16:57.007 [main] INFO  testCases.testCase02_LoginAccount - *****test case started ********
+17:18:51.653 [main] INFO  testCases.testCase01_Registration - ******started test case******
+17:18:51.773 [main] INFO  testCases.testCase01_Registration - ******clicked my account link*****
+17:18:52.084 [main] INFO  testCases.testCase01_Registration - ******clicked register link******
+17:18:52.086 [main] INFO  testCases.testCase01_Registration - ******providing customer details*****
+17:18:53.251 [main] INFO  testCases.testCase01_Registration - ****tetscase completed****
+17:18:55.168 [main] INFO  testCases.testCase02_LoginAccount - *****test case started ********
+17:18:56.479 [main] INFO  testCases.testCase02_LoginAccount - ********** test cased completed ******
+19:52:40.906 [main] INFO  testCases.testCase01_Registration - ******started test case******
+19:52:41.022 [main] INFO  testCases.testCase01_Registration - ******clicked my account link*****
+19:52:41.335 [main] INFO  testCases.testCase01_Registration - ******clicked register link******
+19:52:41.336 [main] INFO  testCases.testCase01_Registration - ******providing customer details*****
+19:52:52.202 [main] ERROR testCases.testCase01_Registration - test failed
+19:52:52.202 [main] DEBUG testCases.testCase01_Registration - debug logs..
+19:52:54.197 [main] INFO  testCases.testCase02_LoginAccount - *****test case started ********
+19:52:55.408 [main] INFO  testCases.testCase02_LoginAccount - ********** test cased completed ******
+10:43:44.083 [main] INFO  testCases.testCase01_Registration - ******started test case******
+10:43:44.236 [main] INFO  testCases.testCase01_Registration - ******clicked my account link*****
+10:43:44.546 [main] INFO  testCases.testCase01_Registration - ******clicked register link******
+10:43:44.547 [main] INFO  testCases.testCase01_Registration - ******providing customer details*****
+10:43:45.775 [main] INFO  testCases.testCase01_Registration - ****tetscase completed****
+17:47:13.922 [main] INFO  testCases.testCase01_Registration - ******started test case******
+17:47:14.048 [main] INFO  testCases.testCase01_Registration - ******clicked my account link*****
+17:47:14.373 [main] INFO  testCases.testCase01_Registration - ******clicked register link******
+17:47:14.375 [main] INFO  testCases.testCase01_Registration - ******providing customer details*****
+17:47:15.567 [main] INFO  testCases.testCase01_Registration - ****tetscase completed****
+17:50:11.570 [main] INFO  testCases.testCase01_Registration - ******started test case******
+17:50:11.697 [main] INFO  testCases.testCase01_Registration - ******clicked my account link*****
+17:50:12.006 [main] INFO  testCases.testCase01_Registration - ******clicked register link******
+17:50:12.007 [main] INFO  testCases.testCase01_Registration - ******providing customer details*****
+17:50:13.360 [main] INFO  testCases.testCase01_Registration - ****tetscase completed****
+17:53:20.120 [main] INFO  testCases.testCase01_Registration - ******started test case******
+17:53:20.259 [main] INFO  testCases.testCase01_Registration - ******clicked my account link*****
+17:53:20.569 [main] INFO  testCases.testCase01_Registration - ******clicked register link******
+17:53:20.571 [main] INFO  testCases.testCase01_Registration - ******providing customer details*****
+17:53:21.781 [main] INFO  testCases.testCase01_Registration - ****tetscase completed****
+17:53:23.671 [main] INFO  testCases.testCase02_LoginAccount - *****test case started ********
+18:02:03.272 [main] INFO  testCases.testCase02_LoginAccount - *****test case started ********
+18:02:04.583 [main] INFO  testCases.testCase02_LoginAccount - ********** test cased completed ******
+18:06:56.469 [main] INFO  testCases.testCase01_Registration - ******started test case******
+18:06:56.597 [main] INFO  testCases.testCase01_Registration - ******clicked my account link*****
+18:06:56.893 [main] INFO  testCases.testCase01_Registration - ******clicked register link******
+18:06:56.894 [main] INFO  testCases.testCase01_Registration - ******providing customer details*****
+18:07:07.767 [main] ERROR testCases.testCase01_Registration - test failed
+18:07:07.767 [main] DEBUG testCases.testCase01_Registration - debug logs..
+18:07:10.137 [main] INFO  testCases.testCase02_LoginAccount - *****test case started ********
+18:07:11.861 [main] INFO  testCases.testCase02_LoginAccount - ********** test cased completed ******
+18:08:42.763 [main] INFO  testCases.testCase01_Registration - ******started test case******
+18:08:42.919 [main] INFO  testCases.testCase01_Registration - ******clicked my account link*****
+18:08:43.214 [main] INFO  testCases.testCase01_Registration - ******clicked register link******
+18:08:43.215 [main] INFO  testCases.testCase01_Registration - ******providing customer details*****
+18:08:54.066 [main] ERROR testCases.testCase01_Registration - test failed
+18:08:54.066 [main] DEBUG testCases.testCase01_Registration - debug logs..
+18:22:51.109 [main] INFO  testCases.testCase01_Registration - ******started test case******
+18:22:51.287 [main] INFO  testCases.testCase01_Registration - ******clicked my account link*****
+18:22:51.605 [main] INFO  testCases.testCase01_Registration - ******clicked register link******
+18:22:51.606 [main] INFO  testCases.testCase01_Registration - ******providing customer details*****
+18:22:52.877 [main] INFO  testCases.testCase01_Registration - ****tetscase completed****
+18:22:54.794 [main] INFO  testCases.testCase02_LoginAccount - *****test case started ********
+18:22:56.175 [main] INFO  testCases.testCase02_LoginAccount - ********** test cased completed ******
+11:52:44.054 [main] INFO  testCases.testCase01_Registration - ******started test case******
+11:52:44.207 [main] INFO  testCases.testCase01_Registration - ******clicked my account link*****
+11:52:44.502 [main] INFO  testCases.testCase01_Registration - ******clicked register link******
+11:52:44.504 [main] INFO  testCases.testCase01_Registration - ******providing customer details*****
+11:52:45.772 [main] INFO  testCases.testCase01_Registration - ****tetscase completed****
+11:52:47.845 [main] INFO  testCases.testCase02_LoginAccount - *****test case started ********
+11:52:49.120 [main] INFO  testCases.testCase02_LoginAccount - ********** test cased completed ******

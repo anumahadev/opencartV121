@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Suite" parallel="tests" thread-count="5">
+<listeners>
+<listener class-name="utilities.extentReport"/>
+</listeners>
+
+
+  <test name="chromeTest">
+    <parameter name="os" value="windows"/>
+    <parameter name="browser" value="chrome"/>
+    <classes>
+      <class name="testCases.testCase01_Registration"/>
+    </classes>
+  </test>
+
+  <test name="edgeTest">
+    <parameter name="os" value="windows"/>
+    <parameter name="browser" value="edge"/>
+    <classes>
+      <class name="testCases.testCase01_Registration"/>
+    </classes>
+  </test>
+
+  <test name="firefoxTest">
+    <parameter name="os" value="windows"/>
+    <parameter name="browser" value="firefox"/>
+    <classes>
+      <class name="testCases.testCase01_Registration"/>
+    </classes>
+  </test>
+
+</suite>
